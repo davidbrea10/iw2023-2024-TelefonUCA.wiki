@@ -2,7 +2,7 @@
 
 ## Diagrama de casos de uso
 PlantUML o Mermaid.js
-...
+```
 @startuml
 left to right direction
 actor Guest as g
@@ -21,7 +21,7 @@ g --> UC1
 g --> UC2
 g --> UC3
 @enduml
-...
+```
 ## Modelo conceptual
 ToDo
 ## Modelo de interfaz de usuario y navegación
