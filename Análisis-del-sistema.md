@@ -2,7 +2,7 @@
 
 ## Diagrama de casos de uso
 PlantUML o Mermaid.js
-```
+```plantuml
 @startuml
 left to right direction
 actor Guest as g
