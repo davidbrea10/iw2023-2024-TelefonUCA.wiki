@@ -7,6 +7,10 @@ Los roles asignados a cada uno de los integrantes del equipo son los siguientes:
 - Manuel Pedrajas Ochoa: 
 
 ## Periodicidad y ubicación de reuniones
+
+Durante el proyecto, vamos a usar el método *SCRUM*, es decir, una metodología ágil dividido en iteraciones semanales. Por ello, nos reuniremos mínimo una vez a la semana en la universidad para ver los objetivos a cumplir hasta la próxima entrega. Adicionalmente, podremos reunirnos para aclarar alguna cuestión a través de Telegram.
+
 ## Definición del DONE
 ## Gestión de conflictos
 ## Selección de herramientas
+
