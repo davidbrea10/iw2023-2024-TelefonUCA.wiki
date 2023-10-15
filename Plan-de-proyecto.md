@@ -21,6 +21,8 @@ ToDo
 ## Selección de herramientas
 
 Como herramienta de gestión para el método ágil, usaremos GitHub.
+
 Comunicación por Telegram.
+
 Lenguaje? API? BD?
 
