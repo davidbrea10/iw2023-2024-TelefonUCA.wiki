@@ -24,5 +24,5 @@ Como herramienta de gestión para el método ágil usaremos GitHub.
 
 Comunicación por Telegram.
 
-Lenguaje? API? BD?
+Herramientas de diseño y modelado? Herramienta de desarrollo?
 
