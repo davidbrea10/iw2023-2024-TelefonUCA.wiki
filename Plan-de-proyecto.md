@@ -22,7 +22,7 @@ ToDo
 
 Como herramienta de gestión para el método ágil usaremos GitHub.
 
-Comunicación por Telegram.
+Para la comunicación del equipo usaremos Telegram.
 
 Como herramienta de desarrollo utilizaremos VSCode.
 
