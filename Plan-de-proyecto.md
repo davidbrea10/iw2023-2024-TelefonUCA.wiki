@@ -20,7 +20,7 @@ Durante el proyecto, vamos a usar el método *SCRUM*, es decir, una metodología
 
 ## Definición del DONE
 
-ToDo
+Un archivo estaría finalizado cuando haya pasado todas las pruebas de caja blanca y caja negra que comprueben la funcionalidad total de este. Además, cabe destacar que todos los integrantes del grupo se encargarán de chequear cada uno de los archivos creados por los demás compañeros.
 
 ## Gestión de conflictos
 
