@@ -3,7 +3,7 @@
 
 Nos encontraremos con roles compartidos por todos los miembros del grupo. Estos roles serán los siguientes: 
 
-- *Arquitecto software*, ya que todos realizaremos el diseño del sistema.
+- ***Arquitecto software***, ya que todos realizaremos el diseño del sistema.
 - *Diseñador de interfaz de usuario*, pues todos formaremos parte del diseño de la interfaz de usuario y daremos el visto bueno.
 - *Programador* y *Tester*, pues cada uno programará o probará partes del código.
 - *Administración de sistemas*, ya que cada uno se encargará de configurar sus dispositivos con los correspondientes entornos de desarrollo.
