@@ -24,5 +24,7 @@ Como herramienta de gestión para el método ágil usaremos GitHub.
 
 Comunicación por Telegram.
 
-Herramientas de diseño y modelado? Herramienta de desarrollo?
+Como herramienta de desarrollo utilizaremos VSCode.
+
+La herramienta que utilizaremos para el diseño y modelado del proyecto será GenMyModel.
 
