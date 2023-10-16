@@ -24,7 +24,7 @@ Un archivo estaría finalizado cuando haya pasado todas las pruebas de caja blan
 
 ## Gestión de conflictos
 
-ToDo
+Si durante las pruebas de caja blanca o caja negra de alguna funcionalidad hubiera algún conflicto, se comunicará al equipo a través de Telegram, o si hiciera falta una reunión, utilizaremos la plataforma de Discord. Después de comunicarlo, dicho *issue* pasará de nuevo a la fase de desarrollo, teniendo que volver a las pruebas cuando esté listo.
 
 ## Selección de herramientas
 
