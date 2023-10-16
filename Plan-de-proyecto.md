@@ -10,9 +10,9 @@ Nos encontraremos con **roles compartidos** por todos los miembros del grupo. Es
 
 Los **roles asignados específicamente a cada uno** de los integrantes del equipo son los siguientes:
 
-- David Brea Piñero: 
-- Candela Oviedo Laynez: 
-- Manuel Pedrajas Ochoa: 
+- David Brea Piñero: Scrum Master.
+- Candela Oviedo Laynez: Analista.
+- Manuel Pedrajas Ochoa: Product Owner.
 
 ## Periodicidad y ubicación de reuniones
 
