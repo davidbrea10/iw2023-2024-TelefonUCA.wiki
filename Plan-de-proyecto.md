@@ -1,38 +1,71 @@
-# Documentación del plan de proyecto
-## Roles asignados
+# Asignación de roles
+Para el correcto desarrollo del proyecto, hemos decidido repartir la carga de trabajo. Sin embargo, al estar en un momento aún joven del proyecto y no ser conscientes de las dificultades de la implementación, se creará otra tabla al final del proyecto con la cantidad de trabajo realizado en cada tarea por cada desarrollador, con el fin de comparar cómo difiere la planificación de los resultados reales.
 
-Nos encontraremos con **roles compartidos** por todos los miembros del grupo. Estos roles serán los siguientes: 
+|           | Scrum Master | Product Owner | Arquitecto software | Analista | Diseñador de interfaz de usuario | Programador | Tester | Administrador de sistemas |
+| :-------: | :----------: | :-----------: | :-----------------: | :------: | :------------------------------: | :---------: | :----: | :-----------------------: |
+| **David Brea Piñero** |   *****     |   *     |      ***         | *   |            ***               |   ***    | *** |         ***            |
+| **Candela Oviedo Laynez** |   *    |   *    |      ***         | *****   |            ***               |   ***    | *** |         ***            |
+| **Manuel Pedrajas Ochoa** |   *     |   *****      |      ***         | *   |            ***               |   ***    | *** |         ***            |
 
-- *Arquitecto software*, ya que todos realizaremos el diseño del sistema.
-- *Diseñador de interfaz de usuario*, pues todos formaremos parte del diseño de la interfaz de usuario y daremos el visto bueno.
-- *Programador* y *Tester*, pues cada uno programará o probará partes del código.
-- *Administración de sistemas*, ya que cada uno se encargará de configurar sus dispositivos con los correspondientes entornos de desarrollo.
 
-Los **roles asignados específicamente a cada uno** de los integrantes del equipo son los siguientes:
+# Roadmap del proyecto
 
-- David Brea Piñero: Scrum Master.
-- Candela Oviedo Laynez: Analista.
-- Manuel Pedrajas Ochoa: Product Owner.
+## v0.1: 17/10/2023 - Entrega del Plan de Proyecto
+Entrega de la planificación del proyecto con los roles asignados, el roadmap definido, las reuniones determinadas, acordados el significado de DONE, la gestión de conflictos y la selección de herramientas.
 
-## Periodicidad y ubicación de reuniones
+## v0.3: 14/11/2023 (aprox.)
+Proyecto con algunos módulos implementados, total o parcialmente.
 
-Durante el proyecto, vamos a usar el método *SCRUM*, es decir, una metodología ágil dividido en iteraciones semanales. Por ello, nos reuniremos mínimo una vez a la semana en la universidad para ver los objetivos a cumplir hasta la próxima entrega. Adicionalmente, podremos reunirnos para aclarar alguna cuestión a través de Telegram.
+## v0.5: 28/11/2023 (aprox.)
+Proyecto con algunos módulos completamente implementados.
 
-## Definición del DONE
+## v0.8: 12/12/2023 (aprox.)
+Proyecto con todos los módulos implementados.
 
-Un archivo estaría finalizado cuando haya pasado todas las pruebas de caja blanca y caja negra que comprueben la funcionalidad total de este. Además, cabe destacar que todos los integrantes del grupo se encargarán de chequear cada uno de los archivos creados por los demás compañeros.
+## v1.0: 11/01/2024 - Entrega del proyecto
+Proyecto completo, con sus módulos implementados y su documentación actualizada.
 
-## Gestión de conflictos
+# Periodicidad y ubicación de reuniones
+Por defecto, se realizarán dos reuniones virtuales semanales, lunes y viernes. Se realizarán a través de la plataforma Discord.
 
-Si durante las pruebas de caja blanca o caja negra de alguna funcionalidad hubiera algún conflicto, se comunicará al equipo a través de Telegram, o si hiciera falta una reunión, utilizaremos la plataforma de Discord. Después de comunicarlo, dicho *issue* pasará de nuevo a la fase de desarrollo, teniendo que volver a las pruebas cuando esté listo.
+# Definición del DONE
 
-## Selección de herramientas
+## ![ToDo](https://img.shields.io/badge/ToDo-3EB950)
+Tarea por hacer.
 
-Como herramienta de gestión para el método ágil usaremos GitHub.
+## ![In Progress](https://img.shields.io/badge/In_Progress-d19922)
+Se realiza la implementación acorde en el código, con su compilación individual exitosa.
 
-Para la comunicación del equipo usaremos Telegram.
+## ![Integration](https://img.shields.io/badge/Integration-2e7def)
+Se integra con el resto del proyecto y se verifica su correcto funcionamiento.
 
-Como herramienta de desarrollo utilizaremos VSCode.
+## ![Under review](https://img.shields.io/badge/Under_Review-d75f9f)
+Se revisa por el resto de desarrolladores.
 
-La herramienta que utilizaremos para el diseño y modelado del proyecto será GenMyModel.
+## ![Test](https://img.shields.io/badge/Test-d36928)
+Se realizan las pruebas de software.
 
+## ![Done](https://img.shields.io/badge/Done-a371f7)
+Tarea realizada.
+
+
+# Gestión de conflictos
+Siempre que haya un conflicto en las versiones de los archivos, se contactará por el grupo de Telegram común para aclararlo.
+
+# Selección de herramientas
+
+## Herramientas de gestión y documentación
+- Github
+
+## Herramientas de comunicación
+- Telegram, para comunicación asíncrona.
+- Discord, para reuniones virtuales.
+
+## Herramientas de diseño y modelado
+- [PlantUML](https://plantuml.com/es/), para los diagramas de modelos.
+- [Wirefy](https://github.com/cjdsie/wirefy), para los wireframes y mockups.
+
+
+## Herramientas de desarrollo
+- Visual Studio Code
+    + Plugin: Maven for Java
