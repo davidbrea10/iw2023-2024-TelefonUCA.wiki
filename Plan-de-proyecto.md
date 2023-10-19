@@ -36,14 +36,14 @@ Tarea por hacer.
 ## ![In Progress](https://img.shields.io/badge/In_Progress-d19922)
 Se realiza la implementación acorde en el código, con su compilación individual exitosa.
 
+## ![Test](https://img.shields.io/badge/Test-d36928)
+Se realizan las pruebas de software.
+
 ## ![Integration](https://img.shields.io/badge/Integration-2e7def)
 Se integra con el resto del proyecto y se verifica su correcto funcionamiento.
 
 ## ![Under review](https://img.shields.io/badge/Under_Review-d75f9f)
 Se revisa por el resto de desarrolladores.
-
-## ![Test](https://img.shields.io/badge/Test-d36928)
-Se realizan las pruebas de software.
 
 ## ![Done](https://img.shields.io/badge/Done-a371f7)
 Tarea realizada.
