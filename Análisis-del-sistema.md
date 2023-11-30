@@ -2,7 +2,7 @@
 
 ## Diagrama de casos de uso
 
-[[https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png|alt=Diagrama de casos de uso]]
+[[https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/main/recursos/imagenes/diagrama_cu.png|alt=Diagrama de casos de uso]]
 
 ## Modelo conceptual
 ToDo
