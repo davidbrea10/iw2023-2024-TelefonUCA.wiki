@@ -3,22 +3,17 @@
 ## Diagrama de casos de uso
 ToDo
 ## Modelo conceptual
-@startuml
-actor Usuario
-actor "Departamento de Ventas y Marketing" as DVM
-actor "Departamento de Atencion al Cliente" as DAC
-actor "Departamento de Finanzas" as DF
-
-Usuario --> (Contratar/Cambiar servicios)
-Usuario --> (Consultar volumen y desglose)
-Usuario --> (Descargar facturas)
-Usuario --> (Activar opciones)
-Usuario --> (Realizar consultas/reclamaciones)
-
-DVM --> (Gestionar características y tarifas de los servicios)
-DAC --> (Gestionar contratos y atender consultas/reclamaciones)
-DF --> (Generar y enviar facturas)
-@enduml
+```mermaid
+graph TD
+    A[Usuario] -->|Contratar/Cambiar servicios| B((Sistema))
+    A -->|Consultar volumen y desglose| B
+    A -->|Descargar facturas| B
+    A -->|Activar opciones (roaming, compartir datos, bloquear números)| B
+    A -->|Realizar consultas/reclamaciones| B
+    C[Departamento de Ventas y Marketing] -->|Gestionar características y tarifas de los servicios| B
+    D[Departamento de Atencion al Cliente] -->|Gestionar contratos y atender consultas/reclamaciones| B
+    E[Departamento de Finanzas] -->|Generar y enviar facturas| B
+```
 
 ## Modelo de interfaz de usuario y navegación
 ToDo
