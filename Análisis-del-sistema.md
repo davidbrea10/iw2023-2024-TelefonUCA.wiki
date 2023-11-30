@@ -4,44 +4,24 @@
 ToDo
 ## Modelo conceptual
 ```mermaid
-graph TD
-  subgraph "Front-Office para Clientes"
-    Consultar_Servicios
-    Contratar_o_Cambiar_Servicios
-    Consultar_Volumen_Mensual
-    Consultar_Desglose
-    Descargar_Facturas
-    Activar_Opciones
-    Enviar_Consultas_Reclamaciones
-  end
+usecaseDiagram
+  :Usuario: --> (Consultar Servicios)
+  :Usuario: --> (Contratar o Cambiar Servicios)
+  :Usuario: --> (Consultar Volumen Mensual)
+  :Usuario: --> (Consultar Desglose)
+  :Usuario: --> (Descargar Facturas)
+  :Usuario: --> (Activar Opciones)
+  :Usuario: --> (Enviar Consultas/Reclamaciones)
 
-  subgraph "Back-Office para Empleados"
-    Gestionar_Caracteristicas
-    Gestionar_Tarifas
-    Gestionar_Contratos
-    Atender_Consultas_Reclamaciones
-    Generar_Facturas
-    Enviar_Facturas
-  end
+  :Departamento de Ventas y Marketing: --> (Gestionar Características)
+  :Departamento de Ventas y Marketing: --> (Gestionar Tarifas)
 
-  subgraph "Sistema"
-    Canalizar_Consultas_Reclamaciones
-  end
+  :Departamento de Atención al Cliente: --> (Gestionar Contratos)
+  :Departamento de Atención al Cliente: --> (Atender Consultas/Reclamaciones)
 
-  Consultar_Servicios --> Canalizar_Consultas_Reclamaciones
-  Contratar_o_Cambiar_Servicios --> Canalizar_Consultas_Reclamaciones
-  Consultar_Volumen_Mensual --> Canalizar_Consultas_Reclamaciones
-  Consultar_Desglose --> Canalizar_Consultas_Reclamaciones
-  Descargar_Facturas --> Canalizar_Consultas_Reclamaciones
-  Activar_Opciones --> Canalizar_Consultas_Reclamaciones
-  Enviar_Consultas_Reclamaciones --> Canalizar_Consultas_Reclamaciones
+  :Departamento de Finanzas: --> (Generar Facturas)
+  :Departamento de Finanzas: --> (Enviar Facturas)
 
-  Gestionar_Caracteristicas --> Canalizar_Consultas_Reclamaciones
-  Gestionar_Tarifas --> Canalizar_Consultas_Reclamaciones
-  Gestionar_Contratos --> Canalizar_Consultas_Reclamaciones
-  Atender_Consultas_Reclamaciones --> Canalizar_Consultas_Reclamaciones
-  Generar_Facturas --> Canalizar_Consultas_Reclamaciones
-  Enviar_Facturas --> Canalizar_Consultas_Reclamaciones
 ```
 
 ## Modelo de interfaz de usuario y navegación
