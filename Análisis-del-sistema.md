@@ -13,5 +13,7 @@ Cuando mencionamos "gestionar" en el contexto del sistema, se espera que conteng
 
 ## Modelo conceptual
 
+[[https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/main/recursos/imagenes/modelo_conceptual.png|alt=Modelo conceptual]]
+
 ## Modelo de interfaz de usuario y navegación
 ToDo
