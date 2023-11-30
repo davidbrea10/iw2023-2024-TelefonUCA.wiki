@@ -1,7 +1,7 @@
 # Documentación de análisis del sistema
 
 ## Diagrama de casos de uso
-![Diagrama de casos de uso](recursos/imagenes/DiagramaDeCasosDeUso.png)
+![Diagrama de casos de uso](recursos/imagenes/diagrama_cu.png)
 ## Modelo conceptual
 ToDo
 ## Modelo de interfaz de usuario y navegación
