@@ -4,24 +4,38 @@
 ToDo
 ## Modelo conceptual
 ```mermaid
-usecaseDiagram
-  :Usuario: --> (Consultar Servicios)
-  :Usuario: --> (Contratar o Cambiar Servicios)
-  :Usuario: --> (Consultar Volumen Mensual)
-  :Usuario: --> (Consultar Desglose)
-  :Usuario: --> (Descargar Facturas)
-  :Usuario: --> (Activar Opciones)
-  :Usuario: --> (Enviar Consultas/Reclamaciones)
+graph TD
+  Usuario -->|Utiliza| FrontOffice
+  FrontOffice -->|Canaliza| Sistema
+  Sistema -->|Canaliza| BackOffice
+  BackOffice -->|Gestiona| VentasMarketing
+  BackOffice -->|Gestiona| AtencionCliente
+  BackOffice -->|Gestiona| Finanzas
 
-  :Departamento de Ventas y Marketing: --> (Gestionar Características)
-  :Departamento de Ventas y Marketing: --> (Gestionar Tarifas)
+  subgraph Usuario
+    ConsultarServicios
+    ContratarCambiarServicios
+    ConsultarVolumenMensual
+    ConsultarDesglose
+    DescargarFacturas
+    ActivarOpciones
+    EnviarConsultasReclamaciones
+  end
 
-  :Departamento de Atención al Cliente: --> (Gestionar Contratos)
-  :Departamento de Atención al Cliente: --> (Atender Consultas/Reclamaciones)
+  subgraph VentasMarketing
+    GestionarCaracteristicas
+    GestionarTarifas
+  end
 
-  :Departamento de Finanzas: --> (Generar Facturas)
-  :Departamento de Finanzas: --> (Enviar Facturas)
+  subgraph AtencionCliente
+    GestionarContratos
+    AtenderConsultasReclamaciones
+  end
 
+  subgraph Finanzas
+    GenerarFacturas
+    EnviarFacturas
+  end
 ```
 
 ## Modelo de interfaz de usuario y navegación
