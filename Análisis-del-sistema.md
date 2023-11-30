@@ -11,8 +11,9 @@ graph TD
     A -->|Activar opciones (roaming, compartir datos, bloquear números)| B
     A -->|Realizar consultas/reclamaciones| B
     C[Departamento de Ventas y Marketing] -->|Gestionar características y tarifas de los servicios| B
-    D[Departamento de Atencion al Cliente] -->|Gestionar contratos y atender consultas/reclamaciones| B
+    D[Departamento de Atención al Cliente] -->|Gestionar contratos y atender consultas/reclamaciones| B
     E[Departamento de Finanzas] -->|Generar y enviar facturas| B
+
 ```
 
 ## Modelo de interfaz de usuario y navegación
