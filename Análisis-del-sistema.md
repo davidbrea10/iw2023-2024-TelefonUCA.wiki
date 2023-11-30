@@ -2,7 +2,7 @@
 
 ## Diagrama de casos de uso
 
-![Diagrama de casos de uso](recursos/imagenes/diagrama_cu.png)
+![Diagrama de casos de uso](recursos/imagenes/diagrama_cu.jpeg)
 
 ## Modelo conceptual
 ToDo
