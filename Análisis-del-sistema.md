@@ -4,15 +4,21 @@
 ToDo
 ## Modelo conceptual
 ```mermaid
-graph TD
-    A[Usuario] -->|Contratar/Cambiar servicios| B((Sistema))
-    A -->|Consultar volumen y desglose| B
-    A -->|Descargar facturas| B
-    A -->|Activar opciones (roaming, compartir datos, bloquear números)| B
-    A -->|Realizar consultas/reclamaciones| B
-    C[Departamento de Ventas y Marketing] -->|Gestionar características y tarifas de los servicios| B
-    D[Departamento de Atención al Cliente] -->|Gestionar contratos y atender consultas/reclamaciones| B
-    E[Departamento de Finanzas] -->|Generar y enviar facturas| B
+graph LR
+    A[README.md]
+    B{Find mermaid graphs<br>and image paths}
+    C[[docker mermaid-cli]]
+    D[[docker mermaid-cli]]
+    E(Graph 1 png image)
+    F(Graph 2 svg image)
+
+    A -->|passed to| B
+    subgraph render-md-mermaid.sh
+      B --> |path/to/image1.png<br>+mermaid source| C
+      B --> |path/to/image2.svg<br>+mermaid source| D
+    end
+    C --> E
+    D --> F
 ```
 
 ## Modelo de interfaz de usuario y navegación
