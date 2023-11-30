@@ -2,6 +2,13 @@
 
 ## Diagrama de casos de uso
 
+Cuando mencionamos "gestionar" en el contexto del sistema, se espera que contenga los métodos CRUD, que son las operaciones básicas utilizadas en la gestión de datos. Estas serán:
+
+1. **Crear (Create)**: Crear nuevos registros o elementos en la base de datos.
+2. **Leer (Read)**: Leer o recuperar información existente de la base de datos.
+3. **Actualizar (Update)**: Modificar o actualizar registros existentes en la base de datos.
+4. **Eliminar (Delete)**: Eliminar registros o elementos de la base de datos.
+
 [[https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/main/recursos/imagenes/diagrama_cu.png|alt=Diagrama de casos de uso]]
 
 ## Modelo conceptual
