@@ -16,29 +16,32 @@ graph TD
   end
 
   subgraph "Back-Office para Empleados"
-    subgraph "Ventas y Marketing"
-      Gestionar_Caracteristicas
-      Gestionar_Tarifas
-    end
-
-    subgraph "Atencion al Cliente"
-      Gestionar_Contratos
-      Atender_Consultas_Reclamaciones
-    end
-
-    subgraph "Finanzas"
-      Generar_Facturas
-      Enviar_Facturas
-    end
+    Gestionar_Caracteristicas
+    Gestionar_Tarifas
+    Gestionar_Contratos
+    Atender_Consultas_Reclamaciones
+    Generar_Facturas
+    Enviar_Facturas
   end
 
   subgraph "Sistema"
     Canalizar_Consultas_Reclamaciones
   end
 
-  "Front-Office para Clientes" --> Canalizar_Consultas_Reclamaciones : Consultas/Reclamaciones
-  Canalizar_Consultas_Reclamaciones --> "Back-Office para Empleados" : Canalizar Consultas/Reclamaciones
+  Consultar_Servicios --> Canalizar_Consultas_Reclamaciones
+  Contratar_o_Cambiar_Servicios --> Canalizar_Consultas_Reclamaciones
+  Consultar_Volumen_Mensual --> Canalizar_Consultas_Reclamaciones
+  Consultar_Desglose --> Canalizar_Consultas_Reclamaciones
+  Descargar_Facturas --> Canalizar_Consultas_Reclamaciones
+  Activar_Opciones --> Canalizar_Consultas_Reclamaciones
+  Enviar_Consultas_Reclamaciones --> Canalizar_Consultas_Reclamaciones
 
+  Gestionar_Caracteristicas --> Canalizar_Consultas_Reclamaciones
+  Gestionar_Tarifas --> Canalizar_Consultas_Reclamaciones
+  Gestionar_Contratos --> Canalizar_Consultas_Reclamaciones
+  Atender_Consultas_Reclamaciones --> Canalizar_Consultas_Reclamaciones
+  Generar_Facturas --> Canalizar_Consultas_Reclamaciones
+  Enviar_Facturas --> Canalizar_Consultas_Reclamaciones
 ```
 
 ## Modelo de interfaz de usuario y navegación
