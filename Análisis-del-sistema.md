@@ -13,7 +13,6 @@ graph TD
     C[Departamento de Ventas y Marketing] -->|Gestionar características y tarifas de los servicios| B
     D[Departamento de Atención al Cliente] -->|Gestionar contratos y atender consultas/reclamaciones| B
     E[Departamento de Finanzas] -->|Generar y enviar facturas| B
-
 ```
 
 ## Modelo de interfaz de usuario y navegación
