@@ -12,6 +12,6 @@ Cuando mencionamos "gestionar" en el contexto del sistema, se espera que conteng
 [[https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/main/recursos/imagenes/diagrama_cu.png|alt=Diagrama de casos de uso]]
 
 ## Modelo conceptual
-ToDo
+
 ## Modelo de interfaz de usuario y navegación
 ToDo
