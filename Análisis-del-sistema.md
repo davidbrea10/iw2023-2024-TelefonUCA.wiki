@@ -9,7 +9,7 @@ Cuando mencionamos "gestionar" en el contexto del sistema, se espera que conteng
 3. **Actualizar (Update)**: Modificar o actualizar registros existentes en la base de datos.
 4. **Eliminar (Delete)**: Eliminar registros o elementos de la base de datos.
 
-[[https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/main/recursos/imagenes/diagrama_cu.png|alt=Diagrama de casos de uso]]
+[[docs/diagrams/img/diagrama_cu.png|alt=Diagrama de casos de uso]]
 
 ## Modelo conceptual
 
