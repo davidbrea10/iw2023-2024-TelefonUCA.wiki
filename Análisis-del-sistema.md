@@ -13,6 +13,14 @@ Cuando mencionamos "gestionar" en el contexto del sistema, se espera que conteng
 
 ## Documentación del Diagrama de Casos de Uso del Front Office
 
+
+Incluir la foto del diagrama
+
+## Documentación del Diagrama de Casos de Uso del Back Office
+
+Incluir la foto del diagrama
+
+
 ## Modelo conceptual
 
 [[https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/main/recursos/imagenes/modelo_conceptual.png|alt=Modelo conceptual]]
