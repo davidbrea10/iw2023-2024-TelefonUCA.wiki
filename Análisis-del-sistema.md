@@ -11,6 +11,8 @@ Cuando mencionamos "gestionar" en el contexto del sistema, se espera que conteng
 
 ![[https://github.com/davidbp10/iw2023-2024-TelefonUCA/tree/main/docs/diagrams/img/diagrama_cu.png|alt=Diagrama de casos de uso]]
 
+## Documentación del Diagrama de Casos de Uso del Front Office
+
 ## Modelo conceptual
 
 [[https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/main/recursos/imagenes/modelo_conceptual.png|alt=Modelo conceptual]]
