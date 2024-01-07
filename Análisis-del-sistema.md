@@ -157,7 +157,84 @@ El diagrama de casos de uso del Back Office describe cómo los empleados interac
 Incluir la foto del diagrama
 
 
-## Modelo conceptual
+## Modelo Conceptual de Datos
+
+### Descripción
+Este diagrama conceptual de datos incluye entidades clave como Usuario, Cliente, Ventas y Marketing, Atención al Cliente, Finanzas, Rol, Contrato, Línea, Tipo de Línea, Fijo, Móvil, Fibra, Factura, Llamada y Reclamación, así como sus relaciones y atributos asociados.
+
+### Entidades
+
+#### Usuario
+- **ID de usuario (PK):** Identificador único del usuario.
+- **Nombre de usuario:** Nombre de acceso del usuario al sistema.
+- **Nombre:** Nombre del usuario.
+- **Apellido:** Apellido del usuario.
+- **Email:** Dirección de correo electrónico del usuario.
+- **Rol:** Rol que desempeña el usuario en el sistema.
+
+#### Cliente
+- **ID de usuario (PK):** Identificador único del cliente.
+
+#### Ventas y Marketing
+
+#### Atención al Cliente
+
+#### Finanzas
+
+#### Rol
+- **Valor (PK):** Valor que identifica de manera única el rol.
+
+#### Contrato
+- **ID de contrato (PK):** Identificador único del contrato.
+
+#### Línea
+- **ID de línea (PK):** Identificador único de la línea.
+- **Tipo:** Tipo de línea.
+- **Precio:** Precio asociado a la línea.
+
+#### Tipo de Línea
+- **Valor (PK):** Valor que identifica de manera única el tipo de línea.
+
+#### Fijo
+- **Número de teléfono:** Número asociado a la línea fija.
+
+#### Móvil
+- **Número de teléfono:** Número asociado a la línea móvil.
+- **Consumo de datos:** Consumo de datos asociado a la línea móvil.
+
+#### Fibra
+- **Velocidad:** Velocidad de conexión de la línea de fibra.
+
+#### Factura
+- **ID de factura (PK):** Identificador único de la factura.
+
+#### Llamada
+- **ID de llamada (PK):** Identificador único de la llamada.
+
+#### Reclamación
+- **ID de reclamación (PK):** Identificador único de la reclamación.
+
+### Relaciones
+
+- La entidad Usuario tiene una relación "tiene" con la entidad Rol.
+- La entidad Usuario tiene relaciones con las entidades Ventas y Marketing, Atención al Cliente y Finanzas indicando el rol que desempeña en cada una.
+- La entidad Línea tiene una relación "tiene" con la entidad Tipo de Línea.
+- La entidad Contrato tiene una relación "Compuesto por" con la entidad Línea.
+- La entidad Cliente tiene una relación "Adquiere" con la entidad Contrato.
+- La entidad Cliente tiene una relación "realiza" con la entidad Reclamación.
+- La entidad Reclamación tiene relaciones "sobre" con la entidad Contrato y "Atiende" con la entidad Atención al Cliente.
+- Las entidades Móvil y Fijo tienen relaciones "Pertenece a" con la entidad Llamada.
+- La entidad Ventas y Marketing tiene la relación "Administra" con la entidad Linea.
+- La entidad Atención al cliente tiene la relación "Administra" con la entidad Cliente.  
+- La entidad Finanzas tiene relaciones "Administra" y "Envía" con la entidad Factura.
+- La entidad Factura tiene una relación "A" con la entidad Cliente.
+- La entidad Contrato tiene una relación "Depende de" con la entidad Factura.
+- La entidad Línea tiene relaciones "Tipo" con las entidades Fijo, Móvil y Fibra.
+
+### Notas adicionales
+- La multiplicidad en las relaciones no está especificada en este nivel conceptual, pero podría ser detallada en modelos más detallados.
+- Cualquier restricción de integridad referencial o reglas de negocio específicas deberían ser documentadas por separado.
+
 
 [[https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/main/recursos/imagenes/modelo_conceptual.png|alt=Modelo conceptual]]
 
