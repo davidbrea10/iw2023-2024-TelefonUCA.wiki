@@ -101,6 +101,59 @@ Incluir la foto del diagrama
 
 ## Documentación del Diagrama de Casos de Uso del Back Office
 
+### Descripción General
+El diagrama de casos de uso del Back Office describe cómo los empleados interactúan con el sistema Back Office, que forma parte del sistema global de la empresa. Los actores principales son Ventas y Marketing, Atención al Cliente y Finanzas, quienes utilizan el sistema para llevar a cabo tareas específicas.
+
+### Actores:
+#### 1. Ventas y Marketing
+   - **Tipo:** Empleado
+   - **Funciones:** Gestionar contratos
+
+#### 2. Atención al Cliente
+   - **Tipo:** Empleado
+   - **Funciones:** Gestionar clientes y atender consultas
+
+#### 3. Finanzas
+   - **Tipo:** Empleado
+   - **Funciones:** Generar facturas y enviar facturas
+
+### Casos de uso:
+#### 1. Gestionar Contratos
+- **Actor Principal:** Ventas y Marketing
+- **Descripción:** Permite a los empleados de Ventas y Marketing gestionar contratos relacionados con los servicios de fibra, móvil, fijo o combinados.
+
+#### 2. Gestionar Clientes
+- **Actor Principal:** Atención al Cliente
+- **Descripción:** Permite a los empleados de Atención al Cliente administrar la información de los clientes.
+
+#### 3. Atender Consultas
+- **Actor Principal:** Atención al Cliente
+- **Descripción:** Permite a los empleados de Atención al Cliente atender consultas realizadas por los clientes, ya sea online u offline.
+
+#### 4. Generar Facturas
+- **Actor Principal:** Finanzas
+- **Descripción:** Permite a los empleados de Finanzas generar facturas para los servicios contratados por los clientes.
+
+#### 5. Enviar Facturas
+- **Actor Principal:** Finanzas
+- **Descripción:** Permite a los empleados de Finanzas enviar las facturas generadas a los clientes, posiblemente en formato PDF.
+
+### Flujo Principal
+1. Los empleados de Ventas y Marketing, Atención al Cliente y Finanzas acceden al sistema Back Office.
+2. El sistema presenta las opciones disponibles para cada departamento.
+3. **Ventas y Marketing:**
+   - Gestionar contratos: Permite al departamento gestionar características y tarifas de servicios prestados.
+4. **Atención al Cliente:**
+   - Gestionar clientes: Permite al departamento gestionar la información de los clientes.
+   - Atender consultas: Permite al departamento atender consultas y reclamaciones enviadas por los clientes.
+5. **Finanzas:**
+   - Generar facturas: Permite al departamento generar facturas para los servicios contratados.
+   - Enviar facturas: Permite al departamento enviar las facturas generadas a los clientes.
+
+### Extensiones
+- Si algún departamento decide no realizar ninguna acción específica, el caso de uso finaliza para ese departamento sin cambios en la información.
+
+
 Incluir la foto del diagrama
 
 
