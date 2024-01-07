@@ -98,6 +98,7 @@ El diagrama de casos de uso del Front Office describe las interacciones del clie
 
 
 Incluir la foto del diagrama
+![Diagrama de Casos de Uso del Front Office](docs/diagrams/UCDiagramFrontOffice.svg)
 
 ## Documentación del Diagrama de Casos de Uso del Back Office
 
@@ -155,6 +156,7 @@ El diagrama de casos de uso del Back Office describe cómo los empleados interac
 
 
 Incluir la foto del diagrama
+![Diagrama de Casos de Uso del Back Office](docs/diagrams/UCDiagramBackOffice.svg)
 
 
 ## Modelo Conceptual de Datos
