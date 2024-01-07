@@ -58,9 +58,6 @@ El diagrama de casos de uso del Front Office describe las interacciones del clie
 - **Descripción:** Permite al cliente activar características adicionales como activar las opciones como roaming, compartir datos entre líneas o bloquear números especiales.
 
 
-
-
-
 ### Flujo Principal
 
 1. El Cliente accede al sistema Front Office.
@@ -91,7 +88,7 @@ El diagrama de casos de uso del Front Office describe las interacciones del clie
    - **Realizar Consulta:**
      - Permite al cliente realizar consultas generales sobre su servicio, incluyendo información específica y asistencia.
 
-- **Asignar Características Adicionales:**
+   - **Asignar Características Adicionales:**
      - Permite al cliente activar características adicionales, como opciones de roaming, compartir datos entre líneas o bloquear números especiales.
 4. El sistema procesa la opción seleccionada por el cliente y realiza las acciones correspondientes.
 5. El flujo principal concluye y el sistema muestra la interfaz correspondiente al resultado de la acción realizada por el cliente. 
