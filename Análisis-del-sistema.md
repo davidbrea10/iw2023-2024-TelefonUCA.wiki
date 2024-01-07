@@ -236,7 +236,8 @@ Este diagrama conceptual de datos incluye entidades clave como Usuario, Cliente,
 - Cualquier restricción de integridad referencial o reglas de negocio específicas deberían ser documentadas por separado.
 
 
-[[https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/main/recursos/imagenes/modelo_conceptual.png|alt=Modelo conceptual]]
+![Modelo Conceptual de Datos](https://raw.githubusercontent.com/davidbp10/iw2023-2024-TelefonUCA/78322904002e07f91b6151c4809d6cd7a3165aca/docs/diagrams/ConceptualDataModel.svg?token=AX4QDMKU2F4XRD6D6TY6O3TFTKCW4)
+
 
 ## Modelo de interfaz de usuario y navegación
 ToDo
