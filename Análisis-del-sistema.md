@@ -17,7 +17,7 @@ Cuando mencionamos "gestionar" en el contexto del sistema, se espera que conteng
 El diagrama de casos de uso del Front Office describe las interacciones del cliente con el sistema Front Office, que forma parte del sistema global de la empresa de telecomunicaciones. El actor principal es el Cliente, quien utiliza el sistema para realizar diversas operaciones relacionadas con su servicio de telecomunicaciones.
 
 ### Actores:
-####1. Cliente
+#### 1. Cliente
    - **Tipo:** Usuario del sistema
 
 ### Casos de uso:
@@ -56,6 +56,8 @@ El diagrama de casos de uso del Front Office describe las interacciones del clie
 #### 9. Asignar características adicionales
 - **Actor Principal:** Cliente
 - **Descripción:** Permite al cliente activar características adicionales como activar las opciones como roaming, compartir datos entre líneas o bloquear números especiales.
+
+
 
 
 
