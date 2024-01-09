@@ -278,7 +278,7 @@ Este modelo conceptual de datos representa las entidades clave y sus relaciones 
 
 
 
-![Modelo Conceptual de Datos](https://raw.githubusercontent.com/davidbp10/iw2023-2024-TelefonUCA/78322904002e07f91b6151c4809d6cd7a3165aca/docs/diagrams/ConceptualDataModel.svg?token=AX4QDMKU2F4XRD6D6TY6O3TFTKCW4)
+![Modelo Conceptual de Datos](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/8d402eb8a4ef73764d7e809778e91332b850b12f/docs/diagrams/ConceptualDataModel.svg)
 
 
 ![Modelo Conceptual de Datos](docs/diagrams/ConceptualDataModel.svg)
