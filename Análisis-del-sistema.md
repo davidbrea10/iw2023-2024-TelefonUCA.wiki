@@ -89,55 +89,66 @@ El diagrama de casos de uso del Back Office describe cómo los empleados interac
 ### Actores:
 #### 1. Ventas y Marketing
    - **Tipo:** Empleado
-   - **Funciones:** Gestionar contratos
+   - **Funciones:** Gestionar líneas a ofertar
 
 #### 2. Atención al Cliente
    - **Tipo:** Empleado
-   - **Funciones:** Gestionar clientes y atender consultas
+   - **Funciones:** Gestionar contratos, Gestionar líneas de cliente, Responder reclamación, Editar reclamación
 
 #### 3. Finanzas
    - **Tipo:** Empleado
-   - **Funciones:** Generar facturas y enviar facturas
+   - **Funciones:** Generar facturas, Enviar facturas
 
-### Casos de uso:
-#### 1. Gestionar Contratos
+### Casos de Uso:
+#### 1. Gestionar líneas a ofertar
 - **Actor Principal:** Ventas y Marketing
-- **Descripción:** Permite a los empleados de Ventas y Marketing gestionar contratos relacionados con los servicios de fibra, móvil, fijo o combinados.
+- **Descripción:** Permite a los empleados de Ventas y Marketing gestionar las líneas ofertadas.
 
-#### 2. Gestionar Clientes
+#### 2. Gestionar Contratos
 - **Actor Principal:** Atención al Cliente
-- **Descripción:** Permite a los empleados de Atención al Cliente administrar la información de los clientes.
+- **Descripción:** Permite a los empleados de Atención al Cliente gestionar contratos relacionados con los servicios de fibra, móvil o fijo.
 
-#### 3. Atender Consultas
+#### 3. Gestionar Líneas de Cliente
 - **Actor Principal:** Atención al Cliente
-- **Descripción:** Permite a los empleados de Atención al Cliente atender consultas realizadas por los clientes, ya sea online u offline.
+- **Descripción:** Permite a los empleados de Atención al Cliente administrar las líneas asociadas a la cuenta de un cliente.
 
-#### 4. Generar Facturas
+#### 4. Responder Reclamación
+- **Actor Principal:** Atención al Cliente
+- **Descripción:** Permite a los empleados de Atención al Cliente responder a las reclamaciones realizadas por los clientes.
+
+#### 5. Editar Reclamación
+- **Actor Principal:** Atención al Cliente
+- **Descripción:** Permite a los empleados de Atención al Cliente realizar ediciones en las reclamaciones existentes.
+
+#### 6. Generar Facturas
 - **Actor Principal:** Finanzas
 - **Descripción:** Permite a los empleados de Finanzas generar facturas para los servicios contratados por los clientes.
 
-#### 5. Enviar Facturas
+#### 7. Enviar Facturas
 - **Actor Principal:** Finanzas
 - **Descripción:** Permite a los empleados de Finanzas enviar las facturas generadas a los clientes, posiblemente en formato PDF.
 
-### Flujo Principal
+### Flujo Principal:
 1. Los empleados de Ventas y Marketing, Atención al Cliente y Finanzas acceden al sistema Back Office.
 2. El sistema presenta las opciones disponibles para cada departamento.
-3. **Ventas y Marketing:**
-   - Gestionar contratos: Permite al departamento gestionar características y tarifas de servicios prestados.
-4. **Atención al Cliente:**
-   - Gestionar clientes: Permite al departamento gestionar la información de los clientes.
-   - Atender consultas: Permite al departamento atender consultas y reclamaciones enviadas por los clientes.
-5. **Finanzas:**
-   - Generar facturas: Permite al departamento generar facturas para los servicios contratados.
-   - Enviar facturas: Permite al departamento enviar las facturas generadas a los clientes.
+   - **Ventas y Marketing:**
+     - Gestionar líneas a ofertar: Permite al departamento gestionar características y tarifas de servicios a ser ofertados.
+   - **Atención al Cliente:**
+     - Gestionar contratos: Permite al departamento gestionar contratos.
+     - Gestionar líneas de cliente: Permite al departamento gestionar las líneas asociadas a las cuentas de los clientes.
+     - Responder reclamación: Permite al departamento atender y responder a reclamaciones de los clientes.
+     - Editar reclamación: Permite al departamento realizar ediciones en las reclamaciones existentes.
+   - **Finanzas:**
+     - Generar facturas: Permite al departamento generar facturas para los servicios contratados por los clientes.
+     - Enviar facturas: Permite al departamento enviar las facturas generadas a los clientes.
 
-### Extensiones
+### Extensiones:
 - Si algún departamento decide no realizar ninguna acción específica, el caso de uso finaliza para ese departamento sin cambios en la información.
 
 
-Incluir la foto del diagrama
-![Diagrama de Casos de Uso del Back Office](docs/diagrams/UCDiagramBackOffice.svg)
+
+
+![Diagrama de Casos de Uso del Back Office](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/8d402eb8a4ef73764d7e809778e91332b850b12f/docs/diagrams/UCDiagramBackOffice.svg)
 
 
 ## Modelo Conceptual de Datos
