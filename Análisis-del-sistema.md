@@ -1,104 +1,85 @@
 # Documentación de análisis del sistema
 
-## Diagrama de casos de uso
-
-Cuando mencionamos "gestionar" en el contexto del sistema, se espera que contenga los métodos CRUD, que son las operaciones básicas utilizadas en la gestión de datos. Estas serán:
-
-1. **Crear (Create)**: Crear nuevos registros o elementos en la base de datos.
-2. **Leer (Read)**: Leer o recuperar información existente de la base de datos.
-3. **Actualizar (Update)**: Modificar o actualizar registros existentes en la base de datos.
-4. **Eliminar (Delete)**: Eliminar registros o elementos de la base de datos.
-
-![[https://github.com/davidbp10/iw2023-2024-TelefonUCA/tree/main/docs/diagrams/img/diagrama_cu.png|alt=Diagrama de casos de uso]]
-
 ## Documentación del Diagrama de Casos de Uso del Front Office
 
 ### Descripción General
-El diagrama de casos de uso del Front Office describe las interacciones del cliente con el sistema Front Office, que forma parte del sistema global de la empresa de telecomunicaciones. El actor principal es el Cliente, quien utiliza el sistema para realizar diversas operaciones relacionadas con su servicio de telecomunicaciones.
+El diagrama de casos de uso del Front Office representa las interacciones entre el cliente y el sistema Front Office de la empresa de telecomunicaciones. El actor principal es el Cliente, quien utiliza diversas funciones del sistema para gestionar su servicio de telecomunicaciones.
 
 ### Actores:
 #### 1. Cliente
    - **Tipo:** Usuario del sistema
 
 ### Casos de uso:
-#### 1. Adquirir una Línea
+#### 1. Registro de Usuario
 - **Actor Principal:** Cliente
-- **Descripción:** Permite al cliente adquirir una nueva línea de telecomunicaciones.
+- **Descripción:** Permite al cliente registrarse en el sistema proporcionando la información necesaria.
 
-#### 2. Gestionar su Contrato
+#### 2. Activación de Usuario
 - **Actor Principal:** Cliente
-- **Descripción:** Permite al cliente gestionar las condiciones y términos de su contrato de servicio.
+- **Descripción:** Permite al cliente activar su cuenta de usuario después del registro.
 
-#### 3. Gestionar sus Líneas
+#### 3. Adquirir un Nuevo Contrato
 - **Actor Principal:** Cliente
-- **Descripción:** Permite al cliente gestionar las líneas asociadas a su cuenta, incluyendo la adición y eliminación de líneas.
+- **Descripción:** Permite al cliente adquirir un nuevo contrato.
 
-#### 4. Consultar Volumen Mensual
+#### 4. Adquirir una Nueva Línea de Cliente
 - **Actor Principal:** Cliente
-- **Descripción:** Permite al cliente consultar el volumen de uso mensual de su servicio.
+- **Descripción:** Permite al cliente adquirir una nueva línea.
 
-#### 5. Consultar SMS
+#### 5. Gestionar mis Contratos
 - **Actor Principal:** Cliente
-- **Descripción:** Permite al cliente consultar el historial de mensajes de texto (SMS) enviados y recibidos.
+- **Descripción:** Permite al cliente gestionar sus contratos de líneas.
 
-#### 6. Consultar Consumo de Datos
+#### 6. Gestionar mis Líneas de Cliente
 - **Actor Principal:** Cliente
-- **Descripción:** Permite al cliente consultar el consumo de datos de su servicio.
+- **Descripción:** Permite al cliente gestionar las líneas asociadas a su cuenta, incluyendo adición y eliminación.
 
-#### 7. Consultar y Descargar Facturas en PDF
+#### 7. Consultar Volumen Mensual de Llamadas
 - **Actor Principal:** Cliente
-- **Descripción:** Permite al cliente consultar y descargar sus facturas mensuales en formato PDF.
+- **Descripción:** Permite al cliente consultar el volumen de llamadas realizado en un mes específico.
 
-#### 8. Realizar Consulta
+#### 8. Consultar Desglose de Llamadas
 - **Actor Principal:** Cliente
-- **Descripción:** Permite al cliente realizar consultas generales sobre su servicio, incluyendo información específica y asistencia.
+- **Descripción:** Permite al cliente revisar detalladamente las llamadas realizadas y recibidas.
 
-#### 9. Asignar características adicionales
+#### 9. Consultar Desglose de Consumo de Datos
 - **Actor Principal:** Cliente
-- **Descripción:** Permite al cliente activar características adicionales como activar las opciones como roaming, compartir datos entre líneas o bloquear números especiales.
+- **Descripción:** Permite al cliente revisar detalladamente el consumo de datos de su servicio.
 
+#### 10. Consultar Volumen Mensual de Datos
+- **Actor Principal:** Cliente
+- **Descripción:** Permite al cliente consultar el volumen de datos utilizado en un mes específico.
+
+#### 11. Consultar mis Facturas
+- **Actor Principal:** Cliente
+- **Descripción:** Permite al cliente revisar sus facturas mensuales.
+
+#### 12. Descargar Factura en PDF
+- **Actor Principal:** Cliente
+- **Descripción:** Permite al cliente descargar una copia de su factura en formato PDF.
+
+#### 13. Recibir Factura por Email
+- **Actor Principal:** Cliente
+- **Descripción:** Permite al cliente recibir su factura mensual por correo electrónico.
+
+#### 14. Realizar Reclamación
+- **Actor Principal:** Cliente
+- **Descripción:** Permite al cliente presentar una reclamación sobre cualquier aspecto de su servicio.
+
+#### 15. Consultar mis Reclamaciones
+- **Actor Principal:** Cliente
+- **Descripción:** Permite al cliente revisar el estado y la información relacionada con sus reclamaciones.
 
 ### Flujo Principal
 
-1. El Cliente accede al sistema Front Office.
+1. El Cliente accede al sistema.
 2. El sistema presenta las opciones disponibles para el cliente.
-3. El Cliente selecciona una de las siguientes opciones:
-
-   - **Adquirir una Línea:**
-     - Permite al cliente adquirir una nueva línea de telecomunicaciones.
-
-   - **Gestionar su Contrato:**
-     - Permite al cliente gestionar las condiciones y términos de su contrato de servicio.
-
-   - **Gestionar sus Líneas:**
-     - Permite al cliente gestionar las líneas asociadas a su cuenta, incluyendo la adición y eliminación de líneas.
-
-   - **Consultar Volumen Mensual:**
-     - Permite al cliente consultar el volumen de uso mensual de su servicio.
-
-   - **Consultar SMS:**
-     - Permite al cliente consultar el historial de mensajes de texto (SMS) enviados y recibidos.
-
-   - **Consultar Consumo de Datos:**
-     - Permite al cliente consultar el consumo de datos de su servicio.
-
-   - **Consultar y Descargar Facturas en PDF:**
-     - Permite al cliente consultar y descargar sus facturas mensuales en formato PDF.
-
-   - **Realizar Consulta:**
-     - Permite al cliente realizar consultas generales sobre su servicio, incluyendo información específica y asistencia.
-
-   - **Asignar Características Adicionales:**
-     - Permite al cliente activar características adicionales, como opciones de roaming, compartir datos entre líneas o bloquear números especiales.
-4. El sistema procesa la opción seleccionada por el cliente y realiza las acciones correspondientes.
-5. El flujo principal concluye y el sistema muestra la interfaz correspondiente al resultado de la acción realizada por el cliente. 
-### Extensiones
-- Los casos de uso (Gestionar su Contrato, Gestionar sus Líneas, Consultar Volumen Mensual, Consultar SMS, Consultar Consumo de Datos, Consultar y Descargar Facturas en PDF, Realizar Consulta) pueden extenderse desde el caso de uso principal (Adquirir una Línea) para proporcionar funcionalidades adicionales al cliente, según sea necesario.
+3. El Cliente selecciona una de las opciones de uso mencionadas anteriormente.
+4. El sistema procesa la opción seleccionada y realiza las acciones correspondientes.
+5. El flujo principal concluye, y el sistema muestra la interfaz correspondiente al resultado de la acción realizada por el cliente.
 
 
-
-Incluir la foto del diagrama
-![Diagrama de Casos de Uso del Front Office](docs/diagrams/UCDiagramFrontOffice.svg)
+![Diagrama de Casos de Uso del Front Office](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/8d402eb8a4ef73764d7e809778e91332b850b12f/docs/diagrams/UCDiagramFrontOffice.svg)
 
 ## Documentación del Diagrama de Casos de Uso del Back Office
 
@@ -158,8 +139,6 @@ El diagrama de casos de uso del Back Office describe cómo los empleados interac
 Incluir la foto del diagrama
 ![Diagrama de Casos de Uso del Back Office](docs/diagrams/UCDiagramBackOffice.svg)
 
-
-## Modelo Conceptual de Datos
 
 ## Modelo Conceptual de Datos
 
@@ -280,8 +259,6 @@ Este modelo conceptual de datos representa las entidades clave y sus relaciones 
 
 ![Modelo Conceptual de Datos](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/8d402eb8a4ef73764d7e809778e91332b850b12f/docs/diagrams/ConceptualDataModel.svg)
 
-
-![Modelo Conceptual de Datos](docs/diagrams/ConceptualDataModel.svg)
 
 
 
