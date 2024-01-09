@@ -161,8 +161,11 @@ Incluir la foto del diagrama
 
 ## Modelo Conceptual de Datos
 
-### Descripción
-Este diagrama conceptual de datos incluye entidades clave como Usuario, Cliente, Ventas y Marketing, Atención al Cliente, Finanzas, Rol, Contrato, Línea, Tipo de Línea, Fijo, Móvil, Fibra, Factura, Llamada y Reclamación, así como sus relaciones y atributos asociados.
+## Modelo Conceptual de Datos
+
+### Descripción del Modelo Conceptual de Datos
+
+Este modelo conceptual de datos representa las entidades clave y sus relaciones en el sistema de telecomunicaciones. A continuación, se detalla cada entidad y su significado, así como las relaciones entre ellas.
 
 ### Entidades
 
@@ -173,69 +176,106 @@ Este diagrama conceptual de datos incluye entidades clave como Usuario, Cliente,
 - **Apellido:** Apellido del usuario.
 - **Email:** Dirección de correo electrónico del usuario.
 - **Rol:** Rol que desempeña el usuario en el sistema.
-
-#### Cliente
-- **ID de usuario (PK):** Identificador único del cliente.
-
-#### Ventas y Marketing
-
-#### Atención al Cliente
-
-#### Finanzas
+- **Relaciones:**
+  - Tiene una relación "1 a muchos" con la entidad Rol.
+  - Tiene una relación "1 a muchos" con la entidad Contrato.
 
 #### Rol
 - **Valor (PK):** Valor que identifica de manera única el rol.
 
 #### Contrato
 - **ID de contrato (PK):** Identificador único del contrato.
-
-#### Línea
-- **ID de línea (PK):** Identificador único de la línea.
-- **Tipo:** Tipo de línea.
-- **Precio:** Precio asociado a la línea.
-
-#### Tipo de Línea
-- **Valor (PK):** Valor que identifica de manera única el tipo de línea.
-
-#### Fijo
-- **Número de teléfono:** Número asociado a la línea fija.
-
-#### Móvil
-- **Número de teléfono:** Número asociado a la línea móvil.
-- **Consumo de datos:** Consumo de datos asociado a la línea móvil.
-
-#### Fibra
-- **Velocidad:** Velocidad de conexión de la línea de fibra.
+- **ID de usuario (FK):** Clave foránea que referencia al Usuario asociado al contrato.
+- **Duración del contrato:** Duración en meses del contrato.
+- **Fecha de inicio:** Fecha de inicio del contrato.
+- **Fecha de fin:** Fecha de finalización del contrato.
+- **Datos compartidos:** Indica si el contrato tiene datos compartidos.
+- **Relaciones:**
+  - Compuesto por una relación "1 a muchos" con la entidad Línea de Cliente.
+  - Tiene una relación "1 a muchos" con la entidad Factura.
 
 #### Factura
 - **ID de factura (PK):** Identificador único de la factura.
+- **Relaciones:**
+  - A una relación "1 a muchos" con la entidad Contrato.
+
+#### Línea
+- **ID de línea (PK):** Identificador único de la línea.
+- **Nombre de línea:** Nombre descriptivo de la línea.
+- **Descripción:** Información adicional sobre la línea.
+- **Precio por minuto:** Precio por minuto de llamadas.
+- **Precio por Megabyte:** Precio por Megabyte de datos.
+- **Duración mínima:** Duración mínima del contrato asociado a la línea.
+- **Minutos gratis:** Minutos gratuitos incluidos en la línea.
+- **Megabytes gratis:** Megabytes gratuitos incluidos en la línea.
+- **Relaciones:**
+  - Tipo una relación "1 a muchos" con la entidad Línea de Cliente.
+
+#### Línea de Cliente
+- **ID de línea de cliente (PK):** Identificador único de la línea de cliente.
+- **ID de contrato (FK):** Clave foránea que referencia al Contrato asociado a la línea de cliente.
+- **ID de línea (FK):** Clave foránea que referencia a la Línea asociada a la línea de cliente.
+- **Número de teléfono:** Número de teléfono asociado a la línea de cliente.
+- **Roaming:** Indica si la línea de cliente tiene habilitado el roaming.
+- **Precio por minuto:** Precio por minuto de llamadas asociado a la línea de cliente.
+- **Precio por Megabyte:** Precio por Megabyte de datos asociado a la línea de cliente.
+- **Minutos gratis:** Minutos gratuitos incluidos en la línea de cliente.
+- **Megabytes gratis:** Megabytes gratuitos incluidos en la línea de cliente.
+- **Relaciones:**
+  - Tiene una relación "1 a muchos" con la entidad Llamada.
+  - Tiene una relación "1 a muchos" con la entidad Consumo de Datos.
+  - Tiene una relación "1 a muchos" con la entidad Bloqueo de Número.
+  - Tiene una relación "1 a muchos" con la entidad Reclamación.
 
 #### Llamada
 - **ID de llamada (PK):** Identificador único de la llamada.
+- **Número de teléfono de origen (FK):** Clave foránea que referencia al número de teléfono de origen.
+- **Número de teléfono de destino (FK):** Clave foránea que referencia al número de teléfono de destino.
+- **Fecha:** Fecha de la llamada.
+- **Duración:** Duración de la llamada.
+- **Relaciones:**
+  - Tiene una relación "1 a muchos" con la entidad Línea de Cliente.
+
+#### Consumo de Datos
+- **ID de consumo de datos (PK):** Identificador único del consumo de datos.
+- **Número de teléfono (FK):** Clave foránea que referencia al número de teléfono asociado al consumo de datos.
+- **Megabytes:** Megabytes consumidos.
+- **Fecha:** Fecha del consumo de datos.
+- **Relaciones:**
+  - Pertenece a una relación "1 a muchos" con la entidad Línea de Cliente.
 
 #### Reclamación
 - **ID de reclamación (PK):** Identificador único de la reclamación.
+- **ID de línea de cliente (FK):** Clave foránea que referencia a la línea de cliente asociada a la reclamación.
+- **Estado (FK):** Clave foránea que referencia al estado actual de la reclamación.
+- **Asunto:** Asunto de la reclamación.
+- **Fecha:** Fecha de la reclamación.
+- **Relaciones:**
+  - Adquiere una relación "1 a muchos" con la entidad Mensaje de Reclamación.
+  - Sobre una relación "1 a muchos" con la entidad Estado de Reclamación.
+  - Tiene una relación "1 a muchos" con la entidad Línea de Cliente.
 
-### Relaciones
+#### Mensaje de Reclamación
+- **ID de mensaje (PK):** Identificador único del mensaje.
+- **ID de reclamación (FK):** Clave foránea que referencia a la reclamación asociada al mensaje.
+- **ID de mensaje padre (FK):** Clave foránea que referencia al mensaje padre (si existe).
+- **Contenido:** Contenido del mensaje.
+- **Fecha y hora:** Fecha y hora del mensaje.
+- **Relaciones:**
+  - Tiene una relación "1 a muchos" con la entidad Mensaje de Reclamación (Mensaje Padre).
+  - Tiene una relación "1 a muchos" con la entidad Línea de Cliente.
 
-- La entidad Usuario tiene una relación "tiene" con la entidad Rol.
-- La entidad Usuario tiene relaciones con las entidades Ventas y Marketing, Atención al Cliente y Finanzas indicando el rol que desempeña en cada una.
-- La entidad Línea tiene una relación "tiene" con la entidad Tipo de Línea.
-- La entidad Contrato tiene una relación "Compuesto por" con la entidad Línea.
-- La entidad Cliente tiene una relación "Adquiere" con la entidad Contrato.
-- La entidad Cliente tiene una relación "realiza" con la entidad Reclamación.
-- La entidad Reclamación tiene relaciones "sobre" con la entidad Contrato y "Atiende" con la entidad Atención al Cliente.
-- Las entidades Móvil y Fijo tienen relaciones "Pertenece a" con la entidad Llamada.
-- La entidad Ventas y Marketing tiene la relación "Administra" con la entidad Linea.
-- La entidad Atención al cliente tiene la relación "Administra" con la entidad Cliente.  
-- La entidad Finanzas tiene relaciones "Administra" y "Envía" con la entidad Factura.
-- La entidad Factura tiene una relación "A" con la entidad Cliente.
-- La entidad Contrato tiene una relación "Depende de" con la entidad Factura.
-- La entidad Línea tiene relaciones "Tipo" con las entidades Fijo, Móvil y Fibra.
+#### Estado de Reclamación
+- **Valor (PK):** Valor que identifica de manera única el estado de la reclamación.
 
-### Notas adicionales
-- La multiplicidad en las relaciones no está especificada en este nivel conceptual, pero podría ser detallada en modelos más detallados.
-- Cualquier restricción de integridad referencial o reglas de negocio específicas deberían ser documentadas por separado.
+#### Bloqueo de Número
+- **ID de bloqueo (PK):** Identificador único del bloqueo de número.
+- **Número de teléfono del bloqueador (FK):** Clave foránea que referencia al número de teléfono que realiza el bloqueo.
+- **Número de teléfono del bloqueado (FK):** Clave foránea que referencia al número de teléfono que es bloqueado.
+- **Relaciones:**
+  - Tiene una relación "1 a muchos" con la entidad Línea de Cliente.
+
+
 
 
 ![Modelo Conceptual de Datos](https://raw.githubusercontent.com/davidbp10/iw2023-2024-TelefonUCA/78322904002e07f91b6151c4809d6cd7a3165aca/docs/diagrams/ConceptualDataModel.svg?token=AX4QDMKU2F4XRD6D6TY6O3TFTKCW4)
