@@ -274,4 +274,9 @@ Este modelo conceptual de datos representa las entidades clave y sus relaciones 
 
 
 ## Modelo de interfaz de usuario y navegación
-ToDo
+
+Este es un modelo de cómo se vería nuestro sistema.
+
+Primero la navegación por la página inicial, el inicio de sesión, el registro de usuario y la activación mediante código.
+
+![Modelo de interfaz de usuario y navegación1](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/336980f9d8ce236237559c7521af404151d7592c/docs/diagrams/img/ModeloInterfazUsuarioNavegacion.png)
