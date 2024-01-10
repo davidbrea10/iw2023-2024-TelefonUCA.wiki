@@ -291,3 +291,5 @@ Estas páginas representan las operaciones del CRUD dentro del perfil de adminis
 
 En la imagen anterior podemos ver la pagina de Perfil de usuario con los datos del usuario, y en la siguiente imagen las páginas para cambiar email y contraseña.
 ![Modelo de interfaz de usuario y navegación5](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/336980f9d8ce236237559c7521af404151d7592c/docs/diagrams/img/ModeloInterfazUsuarioNavegacion6.png)
+
+Por último tenemos las páginas del portal de cliente, donde el cliente puede adquirir una nueva línea, consultar sus datos consumidos, su registro de llamadas y añadir un nuevo registro de llamadas:
