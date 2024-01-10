@@ -281,7 +281,7 @@ Primero la navegación por la página inicial, el inicio de sesión, el registro
 
 ![Modelo de interfaz de usuario y navegación1](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/336980f9d8ce236237559c7521af404151d7592c/docs/diagrams/img/ModeloInterfazUsuarioNavegacion.png)
 
-Estas páginas representan la pagina de usuarios y la de contratos que ambas se pueden encontrar en los portales de los tres tipos de trabajadores ( ventas y marketing, finanzas y atención al cliente)
+Estas páginas representan la pagina de usuarios y la de contratos que ambas se pueden encontrar en algunos perfiles de trabajadores, pero estas van a variar en función del trabajador.
 ![Modelo de interfaz de usuario y navegación2](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/336980f9d8ce236237559c7521af404151d7592c/docs/diagrams/img/ModeloInterfazUsuarioNavegacion2.png)
 
 Estas páginas representan las operaciones del CRUD dentro del perfil de administrador:
