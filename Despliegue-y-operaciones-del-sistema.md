@@ -24,4 +24,5 @@ La arquitectura física de nuestra web desplegada en AWS utilizando AWS Elastic 
 
 En resumen, los usuarios acceden a telefonUCA a través de Internet, que utiliza Amazon Route 53 para dirigir el tráfico a la web en AWS Elastic Beanstalk. Elastic Beanstalk utiliza un Load Balancer para distribuir el tráfico a las instancias EC2 que ejecutan la web. TelefonUCA interactúa con la base de datos en Amazon RDS para leer y escribir datos. Además, se utiliza Amazon S3 para almacenar archivos estáticos o backups, y Amazon CloudWatch para monitorear el rendimiento de la web y base de datos.
 
+## Despliegue continuo mediante AWS y GitHub Actions
 
