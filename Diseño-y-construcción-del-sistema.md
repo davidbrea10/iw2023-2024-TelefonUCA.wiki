@@ -2,7 +2,7 @@
 
 Nuestro sistema esta formado por 3 componentes, el Portal de inicio del sistema, donde los usuarios van a acceder para registrarse, loggearse o para activar su cuenta mediante un código de activación el cual será enviado a su correo electrónico tras el registro, el Back Office System , donde los empleados de la web van a poder realizar sus actividades laborales además de poder consultar los datos de su perfil de usuario, y el Front Office System, donde los clientes van a poder adquirir una nueva línea, consultar sus datos, llamadas... Estos tres componentes se conectan a dos sistemas externos, una api y la base de datos donde se almacena toda la información necesaria para el funcionamiento de nuestro sistema.
 
-![Diagrama de contexto C4](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/e6a8d43d6000904cde1da294f50b2a20ffe67dac/docs/diagrams/Context%20Diagram.svg)
+![Diagrama de contexto C4](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/37ba240c2fac3b6a3ef8c288c65fba4d0e57d780/docs/diagrams/Context%20Diagram.svg)
 
 ## Diagrama de contenedores C4
 
@@ -28,7 +28,7 @@ Este diagrama refleja la composición del Back Office el cual esta formado por v
 - Portal de finanzas: aquí los empleados de finanzas van a poder gestionar y enviar facturas.
 - Portal de administración: donde los empleados encargados van a poder gestionar la configuración del sistema.
 - Perfil de usuario: donde el cliente va a poder consultar sus datos como usuario.
-![Diagrama de contenedores C4 Back Office](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/e6a8d43d6000904cde1da294f50b2a20ffe67dac/docs/diagrams/BackOfficeContainerDiagram.svg)
+![Diagrama de contenedores C4 Back Office](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/37ba240c2fac3b6a3ef8c288c65fba4d0e57d780/docs/diagrams/BackOfficeContainerDiagram.svg)
 
 ## Diagrama de componentes C4
 
