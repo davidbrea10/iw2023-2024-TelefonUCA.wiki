@@ -46,26 +46,26 @@ En el portal cliente podemos encontrar las paginas de:
 
 #### Diagrama de componentes del Perfil de Usuario
 En el perfil de usuario, el cliente va a poder consultar sus datos, cambiar su correo electrónico o su contraseña.
-![Diagrama de componentes del Portal de Usuario](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/a9f0f1d5f158e91a4202e137f4f117a33bc3d7fe/docs/diagrams/PUsuario2ComponentDiagram.svg)
+![Diagrama de componentes del Portal de Usuario](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/37ba240c2fac3b6a3ef8c288c65fba4d0e57d780/docs/diagrams/PUsuario2ComponentDiagram.svg)
 
 ### Diagramas de componentes del contenedor Back Office
 #### Diagrama de componentes del Portal de Ventas
 En el portal de ventas encontramos las siguientes páginas:
 - Página de usuario: donde los empleados van a poder consultar los usuarios asociados al portal.
 - Página de contratos: donde los empleados van a poder consultar los contratos asociados al portal.
-![Diagrama de componentes del Portal de Ventas](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/2a597a6b532fab6ae6c7b59194060051470ff5a6/docs/diagrams/PventasComponentDiagram.svg)
+![Diagrama de componentes del Portal de Ventas](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/37ba240c2fac3b6a3ef8c288c65fba4d0e57d780/docs/diagrams/PventasComponentDiagram.svg)
 
 #### Diagrama de componentes del Portal de Atención al Cliente
 En el portal de atención al cliente encontramos las siguientes páginas:
 - Página de usuario: donde los empleados van a poder consultar los usuarios asociados al portal.
 - Página de contratos: donde los empleados van a poder consultar los contratos asociados al portal.
-![Diagrama de componentes del Portal de Atención al Cliente](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/2a597a6b532fab6ae6c7b59194060051470ff5a6/docs/diagrams/PAtencionClienteComponentDiagram.svg)
+- Página de reclamaciones: donde se pueden gestionar las reclamaciones para ser editadas...
+![Diagrama de componentes del Portal de Atención al Cliente](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/37ba240c2fac3b6a3ef8c288c65fba4d0e57d780/docs/diagrams/PAtencionClienteComponentDiagram.svg)
 
 #### Diagrama de componentes del Portal de Finanzas
 En el portal de finanzas encontramos las siguientes páginas:
-- Página de usuario: donde los empleados van a poder consultar los usuarios asociados al portal.
-- Página de contratos: donde los empleados van a poder consultar los contratos asociados al portal
-![Diagrama de componentes del Portal de Finanzas](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/2a597a6b532fab6ae6c7b59194060051470ff5a6/docs/diagrams/PFinanzasComponentDiagram.svg)
+- Página de facturas: donde se muestran las facturas y se pueden hacer varias operaciones con ellas.
+![Diagrama de componentes del Portal de Finanzas](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/37ba240c2fac3b6a3ef8c288c65fba4d0e57d780/docs/diagrams/PFinanzasComponentDiagram.svg)
 
 #### Diagrama de componentes del Portal de Administración
 En el portal de administración los empleados van a poder acceder al CRUD y realizar las siguientes acciones:
@@ -76,11 +76,11 @@ En el portal de administración los empleados van a poder acceder al CRUD y real
 - Nuevo mensaje de ticket: aquí los empleados van a poder poner un nuevo mensaje de ticket con la fecha y la hora.
 
 Además los empleados de administración van a poder ver un listado de usuarios y de contratos.
-![Diagrama de componentes del Portal de Administrador](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/2a597a6b532fab6ae6c7b59194060051470ff5a6/docs/diagrams/PAdmimComponentDiagram.svg)
+![Diagrama de componentes del Portal de Administrador](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/37ba240c2fac3b6a3ef8c288c65fba4d0e57d780/docs/diagrams/PAdmimComponentDiagram.svg)
 
 #### Diagrama de componentes del Perfil de Usuario
 En el perfil de usuario, los empleados van a poder consultar sus datos, cambiar su correo electrónico o su contraseña.
-![Diagrama de componentes del Portal de Usuario](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/2a597a6b532fab6ae6c7b59194060051470ff5a6/docs/diagrams/PUsuarioComponentDiagram.svg)
+![Diagrama de componentes del Portal de Usuario](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/37ba240c2fac3b6a3ef8c288c65fba4d0e57d780/docs/diagrams/PUsuarioComponentDiagram.svg)
 
 
 ## Diagrama de clases de UML
