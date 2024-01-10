@@ -20,7 +20,7 @@ Como estos diagramas se obtienen de los diagramas anteriores, en nuestro sistema
 ### Diagramas de componentes del contenedor Front Office
 
 #### Diagrama de componente del Portal de Cliente
-![Diagrama de componentes del Portal de Cliente] (https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/373676bf157ab0e64d4d5700e9be52ea9fd3da86/docs/diagrams/PClienteComponentDiagram.svg)
+![Diagrama de componentes del Portal de Cliente](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/a9f0f1d5f158e91a4202e137f4f117a33bc3d7fe/docs/diagrams/PClienteComponentDiagram.svg)
 
 #### Diagrama de componente del Perfil de Usuario
 ![Diagrama de componentes del Portal de Usuario](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/a9f0f1d5f158e91a4202e137f4f117a33bc3d7fe/docs/diagrams/PUsuario2ComponentDiagram.svg)
