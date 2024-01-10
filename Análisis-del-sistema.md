@@ -293,3 +293,4 @@ En la imagen anterior podemos ver la pagina de Perfil de usuario con los datos d
 ![Modelo de interfaz de usuario y navegación5](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/336980f9d8ce236237559c7521af404151d7592c/docs/diagrams/img/ModeloInterfazUsuarioNavegacion6.png)
 
 Por último tenemos las páginas del portal de cliente, donde el cliente puede adquirir una nueva línea, consultar sus datos consumidos, su registro de llamadas y añadir un nuevo registro de llamadas:
+![Modelo de interfaz de usuario y navegación6](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/f8c5bfe3a2c25b10f75564fee2b99f2691e22eb7/docs/diagrams/img/ModeloInterfazUsuarioNavegacion7.png)
