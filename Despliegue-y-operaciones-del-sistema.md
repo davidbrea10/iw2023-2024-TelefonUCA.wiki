@@ -24,5 +24,16 @@ La arquitectura física de nuestra web desplegada en AWS utilizando AWS Elastic 
 
 En resumen, los usuarios acceden a telefonUCA a través de Internet, que utiliza Amazon Route 53 para dirigir el tráfico a la web en AWS Elastic Beanstalk. Elastic Beanstalk utiliza un Load Balancer para distribuir el tráfico a las instancias EC2 que ejecutan la web. TelefonUCA interactúa con la base de datos en Amazon RDS para leer y escribir datos. Además, se utiliza Amazon S3 para almacenar archivos estáticos o backups, y Amazon CloudWatch para monitorear el rendimiento de la web y base de datos.
 
-## Despliegue continuo mediante AWS y GitHub Actions
+## Integración y despliegue continuo mediante AWS y GitHub Actions
+
+Hemos desplegado nuestro proyecto en AWS utilizando los servicios mencionados en la arquitectura física y además hemos realizado el despliegue continuo de nuestro proyecto utilizando GitHub Actions.
+De manera resumida, lo que hemos realizado ha sido:
+- Crear un runner en GitHub Actions.
+- Hemos creado un workflow donde hemos escrito los tokens y los códigos necesarios.
+- Hemos añadido las credenciales de AWS a los GitHub Secrets
+- Hemos analizado nuestro software con Sonar Cloud además de añadir toda la configuración necesaria.
+- Hemos liberado software en GitHub Packages configurando todos los datos necesarios.
+- Hemos monitoreado los despliegues para comprobar el funcionamiento.
+- Y al final de todo, desplegamos en AWS.
+
 
