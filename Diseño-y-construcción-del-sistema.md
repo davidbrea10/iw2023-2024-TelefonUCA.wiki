@@ -18,8 +18,6 @@ Este diagrama de contenedores refleja la composición del portal de inicio del s
 Este diagrama refleja la composición del Front Office el cual esta formado por varios componentes:
 - Portal del cliente: donde el cliente va a poder adquirir una nueva linea, consultar sus datos...
 - Perfil de usuario: donde el cliente va a poder consultar sus datos como usuario.
-* 
-***
 
 ![Diagrama de contenedores C4 Front Office](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/e6a8d43d6000904cde1da294f50b2a20ffe67dac/docs/diagrams/FrontOfficeContainerDiagram.svg)
 
