@@ -280,3 +280,14 @@ Este es un modelo de cómo se vería nuestro sistema.
 Primero la navegación por la página inicial, el inicio de sesión, el registro de usuario y la activación mediante código.
 
 ![Modelo de interfaz de usuario y navegación1](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/336980f9d8ce236237559c7521af404151d7592c/docs/diagrams/img/ModeloInterfazUsuarioNavegacion.png)
+
+Estas páginas representan la pagina de usuarios y la de contratos que ambas se pueden encontrar en los portales de los tres tipos de trabajadores ( ventas y marketing, finanzas y atención al cliente)
+![Modelo de interfaz de usuario y navegación2](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/336980f9d8ce236237559c7521af404151d7592c/docs/diagrams/img/ModeloInterfazUsuarioNavegacion2.png)
+
+Estas páginas representan las operaciones del CRUD dentro del perfil de administrador:
+
+![Modelo de interfaz de usuario y navegación3](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/336980f9d8ce236237559c7521af404151d7592c/docs/diagrams/img/ModeloInterfazUsuarioNavegacion4.png)
+![Modelo de interfaz de usuario y navegación4](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/336980f9d8ce236237559c7521af404151d7592c/docs/diagrams/img/ModeloInterfazUsuarioNavegacion5.png)
+
+En la imagen anterior podemos ver la pagina de Perfil de usuario con los datos del usuario, y en la siguiente imagen las páginas para cambiar email y contraseña.
+![Modelo de interfaz de usuario y navegación5](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/336980f9d8ce236237559c7521af404151d7592c/docs/diagrams/img/ModeloInterfazUsuarioNavegacion6.png)
