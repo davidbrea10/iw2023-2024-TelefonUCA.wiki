@@ -84,3 +84,4 @@ En el perfil de usuario, los empleados van a poder consultar sus datos, cambiar 
 
 
 ## Diagrama de clases de UML
+Nuestro sistema posee 5 diagramas de clases UML, uno por cada clase (Bill, Contract, Line, Ticket, User) y en cada uno de ellos se representan las relaciones de las clases con sus vistas, servicios y repositorios.
