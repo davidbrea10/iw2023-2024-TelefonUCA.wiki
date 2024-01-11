@@ -40,9 +40,13 @@ En el portal cliente podemos encontrar las paginas de:
 - Mi registro de llamadas: donde se pueden consultar las llamadas realizadas y recibidas.
 - Mi consumo de datos: donde el usuario puede consultar su consumo.
 - Nuevo registro de llamadas: donde se puede añadir un nuevo registro de llamadas.
-- Contratos: donde el usuario puede consultar sus contratos.
+- Mis facturas: donde el cliente va a poder consultar la información de sus facturas.
+- Nuevo mensaje de ticket: donde el cliente va a poder añadir un nuevo mensaje de ticket.
+- Mis tickets: donde se pueden consultar los tickets del cliente.
+- Nuevo bloqueo de número: donde el cliente va a poder bloquear un nuevo número.
+- Lista de números bloqueados: donde el cliente va a poder consultar todos los números que tiene bloqueados.
 
-![Diagrama de componentes del Portal de Cliente](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/a9f0f1d5f158e91a4202e137f4f117a33bc3d7fe/docs/diagrams/PClienteComponentDiagram.svg)
+![Diagrama de componentes del Portal de Cliente](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/66521fed3a76db49c764145a0fa018ea92f301b0/docs/diagrams/PClienteComponentDiagram.svg)
 
 #### Diagrama de componentes del Perfil de Usuario
 En el perfil de usuario, el cliente va a poder consultar sus datos, cambiar su correo electrónico o su contraseña.
@@ -51,32 +55,32 @@ En el perfil de usuario, el cliente va a poder consultar sus datos, cambiar su c
 ### Diagramas de componentes del contenedor Back Office
 #### Diagrama de componentes del Portal de Ventas
 En el portal de ventas encontramos las siguientes páginas:
-- Página de usuario: donde los empleados van a poder consultar los usuarios asociados al portal.
-- Página de contratos: donde los empleados van a poder consultar los contratos asociados al portal.
-![Diagrama de componentes del Portal de Ventas](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/37ba240c2fac3b6a3ef8c288c65fba4d0e57d780/docs/diagrams/PventasComponentDiagram.svg)
+- Página de nueva línea a ofertar: donde el personal de ventas puede añadir una nueva línea para ser ofertada.
+![Diagrama de componentes del Portal de Ventas](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/66521fed3a76db49c764145a0fa018ea92f301b0/docs/diagrams/PventasComponentDiagram.svg)
 
 #### Diagrama de componentes del Portal de Atención al Cliente
 En el portal de atención al cliente encontramos las siguientes páginas:
 - Página de usuario: donde los empleados van a poder consultar los usuarios asociados al portal.
 - Página de contratos: donde los empleados van a poder consultar los contratos asociados al portal.
-- Página de reclamaciones: donde se pueden gestionar las reclamaciones para ser editadas...
-![Diagrama de componentes del Portal de Atención al Cliente](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/37ba240c2fac3b6a3ef8c288c65fba4d0e57d780/docs/diagrams/PAtencionClienteComponentDiagram.svg)
+- Página de responder tickets: donde los empleados de atención al cliente van a poder responder tickets de clientes.
+- Página de nueva línea de cliente: donde se puede registrar una nueva línea para un cliente.
+![Diagrama de componentes del Portal de Atención al Cliente](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/66521fed3a76db49c764145a0fa018ea92f301b0/docs/diagrams/PAtencionClienteComponentDiagram.svg)
 
 #### Diagrama de componentes del Portal de Finanzas
 En el portal de finanzas encontramos las siguientes páginas:
-- Página de facturas: donde se muestran las facturas y se pueden hacer varias operaciones con ellas.
-![Diagrama de componentes del Portal de Finanzas](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/37ba240c2fac3b6a3ef8c288c65fba4d0e57d780/docs/diagrams/PFinanzasComponentDiagram.svg)
+- Página de cuentas: donde se muestran las facturas y se pueden hacer varias operaciones con ellas.
+![Diagrama de componentes del Portal de Finanzas](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/66521fed3a76db49c764145a0fa018ea92f301b0/docs/diagrams/PFinanzasComponentDiagram.svg)
 
 #### Diagrama de componentes del Portal de Administración
 En el portal de administración los empleados van a poder acceder al CRUD y realizar las siguientes acciones:
 - Nuevo registro de llamadas: aquí los empleados van a poder añadir un nuevo registro de llamada, con el emisor, receptor, fecha y duración de la llamada.
 - Nuevo registro de datos: aquí se puede añadir un nuevo registro de datos, con el numero de teléfono asociado, los megabytes consumidos y la fecha.
 - Nueva línea de cliente: aquí los empleados pueden añadir una nueva línea de un cliente, con el número de teléfono, el ID del contrato, el ID de la línea ofertada, el precio por minuto...
+- Nueva línea a ofertar: aquí los empleados pueden añadir una nueva línea a ofertar en  el sistema.
 - Nuevo ticket: los empleados pueden crear un nuevo ticket con la línea del cliente, el asunto, el estado y la fecha.
 - Nuevo mensaje de ticket: aquí los empleados van a poder poner un nuevo mensaje de ticket con la fecha y la hora.
 
-Además los empleados de administración van a poder ver un listado de usuarios y de contratos.
-![Diagrama de componentes del Portal de Administrador](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/37ba240c2fac3b6a3ef8c288c65fba4d0e57d780/docs/diagrams/PAdmimComponentDiagram.svg)
+![Diagrama de componentes del Portal de Administrador](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/66521fed3a76db49c764145a0fa018ea92f301b0/docs/diagrams/PAdmimComponentDiagram.svg)
 
 #### Diagrama de componentes del Perfil de Usuario
 En el perfil de usuario, los empleados van a poder consultar sus datos, cambiar su correo electrónico o su contraseña.
