@@ -281,16 +281,19 @@ Primero la navegación por la página inicial, el inicio de sesión, el registro
 
 ![Modelo de interfaz de usuario y navegación1](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/336980f9d8ce236237559c7521af404151d7592c/docs/diagrams/img/ModeloInterfazUsuarioNavegacion.png)
 
-Estas páginas representan la pagina de usuarios y la de contratos que ambas se pueden encontrar en algunos perfiles de trabajadores, pero estas van a variar en función del trabajador.
-![Modelo de interfaz de usuario y navegación2](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/336980f9d8ce236237559c7521af404151d7592c/docs/diagrams/img/ModeloInterfazUsuarioNavegacion2.png)
+Como podemos ver en la siguiente imagen, los empleados de ventas y marketing tendrán una página donde van a poder añadir líneas a ofertar, los empleados de finanzas tienen una página de cuentas y los empleados de atención al cliente tienen las páginas de usuarios, contratos, nueva línea de cliente y responder tickets
+![Modelo de interfaz de usuario y navegación2](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/3d09ef304eade3117ce6817ef3aa28d0c89b3635/docs/diagrams/img/ModeloInterfazUsuarioNavegacion2.png)
+
+![Modelo de interfaz de usuario y navegación3](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/3d09ef304eade3117ce6817ef3aa28d0c89b3635/docs/diagrams/img/ModeloInterfazUsuarioNavegacion9.png)
 
 Estas páginas representan las operaciones del CRUD dentro del perfil de administrador:
 
-![Modelo de interfaz de usuario y navegación3](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/336980f9d8ce236237559c7521af404151d7592c/docs/diagrams/img/ModeloInterfazUsuarioNavegacion4.png)
-![Modelo de interfaz de usuario y navegación4](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/336980f9d8ce236237559c7521af404151d7592c/docs/diagrams/img/ModeloInterfazUsuarioNavegacion5.png)
+![Modelo de interfaz de usuario y navegación4](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/3d09ef304eade3117ce6817ef3aa28d0c89b3635/docs/diagrams/img/ModeloInterfazUsuarioNavegacion4.png)
+![Modelo de interfaz de usuario y navegación5](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/3d09ef304eade3117ce6817ef3aa28d0c89b3635/docs/diagrams/img/ModeloInterfazUsuarioNavegacion5.png)
 
-En la imagen anterior podemos ver la pagina de Perfil de usuario con los datos del usuario, y en la siguiente imagen las páginas para cambiar email y contraseña.
-![Modelo de interfaz de usuario y navegación5](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/336980f9d8ce236237559c7521af404151d7592c/docs/diagrams/img/ModeloInterfazUsuarioNavegacion6.png)
+En la imagen posterior podemos ver la pagina de Perfil de usuario con los datos del usuario y páginas para cambiar email y contraseña.
+![Modelo de interfaz de usuario y navegación6](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/3d09ef304eade3117ce6817ef3aa28d0c89b3635/docs/diagrams/img/ModeloInterfazUsuarioNavegacion6.png)
 
-Por último tenemos las páginas del portal de cliente, donde el cliente puede adquirir una nueva línea, consultar sus datos consumidos, su registro de llamadas y añadir un nuevo registro de llamadas:
-![Modelo de interfaz de usuario y navegación6](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/f8c5bfe3a2c25b10f75564fee2b99f2691e22eb7/docs/diagrams/img/ModeloInterfazUsuarioNavegacion7.png)
+Por último tenemos las páginas del portal de cliente, donde el cliente puede consultar sus datos consumidos, su registro de llamadas, añadir un nuevo registro de llamadas, ver sus facturas, escribir un nuevo mensaje de ticket, consultar sus tickets, bloquear un nuevo número y consultar los números bloqueados.
+![Modelo de interfaz de usuario y navegación7](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/3d09ef304eade3117ce6817ef3aa28d0c89b3635/docs/diagrams/img/ModeloInterfazUsuarioNavegacion7.png)
+![Modelo de interfaz de usuario y navegación8](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/3d09ef304eade3117ce6817ef3aa28d0c89b3635/docs/diagrams/img/ModeloInterfazUsuarioNavegacion8.png)
