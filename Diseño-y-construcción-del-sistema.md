@@ -15,7 +15,7 @@ Este diagrama refleja la composición de TelefonUCA, como podemos ver, este est�
 ### Diagramas de componentes del contenedor Sitio Web
 Este diagrama refleja que el sitio web , se encuentra compuesto de la interfaz de usuario , donde el cliente puede interactuar con el sistema, la lógica de vistas, la cual contiene la lógica de presentación y el manejo de eventos de la interfaz de usuario, el enlace de datos , el cual sincroniza la interfaz de usuario con el modelo de datos, y la navegación, la cual gestiona la navegación entre las distintas vistas del sistema. 
 
-![Diagrama de componentes del sitio web](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/9ac40a8006c0e4739bcf36e74f9e1d14e33936b0/docs/diagrams/WebComponentDiagramC4.svg)
+![Diagrama de componentes del sitio web](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/ea8889c502cb09edb8330ddbc71d8cad0daeb4ba/docs/diagrams/WebComponentDiagramC4.svg)
 
 #### Diagrama de componentes del contenedor Backend
 Como podemos ver el backend se encuentra compuesto por los siguientes componentes: API Gateway, el cual provee un punto de entrada para las llamadas backend, el servicio de soporte, el cual maneja las consultas y las reclamaciones con los usuarios,  el servicio de autenticación, el cual maneja la autenticación y la autorización de los usuarios, el servicio de usuario, el cual gestiona la información de los usuarios y sus contratos y el servicio de facturación, el cual genera y administra las facturas y los pagos.
