@@ -27,3 +27,8 @@ Como podemos ver el backend se encuentra compuesto por los siguientes componente
 Nuestro sistema posee 5 diagramas de clases UML, uno por cada clase (Bill, Contract, Line, Ticket, User) y en cada uno de ellos se representan las relaciones de las clases con sus vistas, servicios y repositorios.
 
 Estos diagramas se pueden encontrar en la carpeta /docs/diagrams de nuestro proyecto.
+
+
+
+![Diagrama UML de la clase Bill]()
+![Diagrama UML de la clase Bill]()
