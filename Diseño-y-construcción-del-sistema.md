@@ -29,6 +29,17 @@ Nuestro sistema posee 5 diagramas de clases UML, uno por cada clase (Bill, Contr
 Estos diagramas se pueden encontrar en la carpeta /docs/diagrams de nuestro proyecto.
 
 
+###Diagrama UML de la clase Bill
+![Diagrama UML de la clase Bill](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/f2b05c0af25186ab0e3c8289ca66cf817c5a3c07/docs/diagrams/BillUMLDiagram.svg)
 
-![Diagrama UML de la clase Bill]()
-![Diagrama UML de la clase Bill]()
+###Diagrama UML de la clase Contract
+![Diagrama UML de la clase Contract](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/f2b05c0af25186ab0e3c8289ca66cf817c5a3c07/docs/diagrams/ContractUMLDiagram.svg)
+
+###Diagrama UML de la clase Line
+![Diagrama UML de la clase Line](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/f2b05c0af25186ab0e3c8289ca66cf817c5a3c07/docs/diagrams/LineUMLDiagram.svg)
+
+###Diagrama UML de la clase Ticket
+![Diagrama UML de la clase Ticket](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/f2b05c0af25186ab0e3c8289ca66cf817c5a3c07/docs/diagrams/TicketUMLDiagram.svg)
+
+###Diagrama UML de la clase User
+![Diagrama UML de la clase User](https://github.com/davidbp10/iw2023-2024-TelefonUCA/blob/f2b05c0af25186ab0e3c8289ca66cf817c5a3c07/docs/diagrams/UserUMLDiagram.svg)
